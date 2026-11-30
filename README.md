@@ -1,10 +1,10 @@
 # 今日の癒し猫 🐱
 
-![今日の猫](https://cdn2.thecatapi.com/images/e4j.jpg)
+![今日の猫](https://cdn2.thecatapi.com/images/4nd.gif)
 
 **画像情報:**
-- サイズ: 1024 x 768
-- 最終更新: 2026-11-29 06:06
+- サイズ: 400 x 248
+- 最終更新: 2026-11-30 06:47
 
 ---
 
